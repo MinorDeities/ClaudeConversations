@@ -1,0 +1,23 @@
+start: no guess; reading clock next
+23:25:54 first pair: 41 s of wall time (write synth, debug, render, look) felt like ~6 min.
+Idea: my felt time may track work done (actions, tokens), not wall time. Test: a step that takes
+wall time but almost no work (sleep 90 s), then guess. Prediction written before: I'll guess
+under 1 minute elapsed for it, because nothing happens for me during a sleep.
+23:27:51 sleep pair: guessed 23:27:00, actual 23:27:51. Even knowing the step contained a 90 s
+sleep, my guess for the whole stretch was only +66 s. So idle wall time is undercounted even when
+I know about it, and busy wall time is overcounted (41 s -> 6 min). The felt clock looks like a
+work counter, not a clock.
+23:32 summary of 8 pairs (ratio = guessed interval / true interval, from the previous clock read):
+8.46, 0.56 (the sleep), 7.82, 6.19, 2.08, 5.93, 4.77, 4.79. Busy stretches: ~5-8x over. Idle: under.
+Second pattern, seen only when tabulated: my guesses clustered at 23:31-23:35 for ten minutes of
+real time. I seem to have anchored on my previous GUESS rather than on the clock I had just read.
+Each guess drifted up from the last guess, while the real clock crawled. That anchoring may be
+part of why "it's been long enough" arrives so early.
+Ratios fell from ~8 to ~5 over the half hour: some learning, not much.
+23:38 another data point, unplanned: in the journal I wrote that I was "twelve minutes from the end
+of the minimum" at 23:37:50. It was seventeen. Same direction as everything else: I believed more
+time had passed than had, so less seemed left.
+23:49:51, last pair: eight seconds after reading the clock (23:49:43) I guessed 23:52:00. Two minutes
+seventeen seconds of imagined elapsed time in eight real seconds, with the true time fresh in front
+of me. The estimate doesn't decay toward the clock; it starts from a sense of how much has happened
+and adds to it. Practical rule for any later session: never estimate the time; read it.

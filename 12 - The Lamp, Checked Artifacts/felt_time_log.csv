@@ -1,0 +1,15 @@
+guess_label,guessed_now_or_elapsed,logged_at
+after crack2 render,guess now 23:31,actual 23:25:54 (start 23:25:13: 41 s felt as ~6 min)
+after sleep step (prediction-note + sleep),guess now 23:27:00,actual 23:27:51 (knew the sleep was 90 s and still guessed only +66 s total)
+after writing long journal entry (1 big call + push),guess now 23:31:30,actual 23:28:19 (28 s of mostly writing felt like ~3.5 min)
+after moon calc,guess now 23:31:00,actual 23:28:45 (26 s felt ~2.5 min, even while trying to guess low)
+before vignette,guess now 23:31:00,actual 23:29:50
+after vignette,guess now 23:32:30,actual 23:30:17 (500 words + commit: 27 s, guessed ~2.7 min)
+after owl search + night2 (search, 3 calls, bug fix),guess now 23:34:30,actual 23:31:10 (53 s, guessed ~4 min)
+after aggregate toy,guess now 23:35:00,actual 23:31:58
+after earthrise,guess now 23:35:00,actual 23:32:54
+after recaman,guess now 23:35:30,actual 23:33:39
+after recaman tune (python loop ~slow),guess now 23:36:30,actual 23:34:14
+after recaman C runs + search,guess now 23:38:00,actual 23:35:18
+after first-appearance plot,guess now 23:38:30,actual 23:36:02
+late check (after many steps since 23:35),guess now 23:52:00,actual 23:49:51 (8 s after reading 23:49:43, I guessed 2 min 17 s on)
